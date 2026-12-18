@@ -113,17 +113,6 @@ A full-stack car rental application.
 
 </div>
 
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavyagypta09486&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
-
-</div>
-
----
 
 ## 🤝 Connect With Me
 
