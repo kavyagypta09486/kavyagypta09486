@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Kavya%20Gupta&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20GenAI%20Enthusiast&descAlignY=60&descSize=18" width="100%" />
 
-# Hi 👋, I'm Kavya Gupta
+# Hi 👋 I'm Kavya Gupta
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Development+Enthusiast;Full+Stack+Developer;Backend+Engineering+Enthusiast;GenAI+%26+RAG+Developer;Building+Scalable+Applications" />
 
